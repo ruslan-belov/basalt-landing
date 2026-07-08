@@ -1,8 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
-import { CheckCircle } from "@phosphor-icons/react/dist/ssr";
+import { LiveQueuePreview } from "./live-queue-preview";
 
 export function Hero() {
   const reduce = useReducedMotion();
@@ -39,40 +38,11 @@ export function Hero() {
         </motion.div>
 
         <motion.div
-          className="relative"
           initial={reduce ? false : { opacity: 0, scale: 0.97 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
         >
-          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-border bg-surface">
-            <Image
-              src="https://picsum.photos/seed/basalt-agent-console/900/1125"
-              alt="Abstract dark technical texture representing an AI operations console"
-              fill
-              priority
-              className="object-cover opacity-70 grayscale"
-              sizes="(min-width: 1024px) 500px, 90vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/10 to-transparent" />
-          </div>
-
-          <motion.div
-            initial={reduce ? false : { opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="absolute -bottom-6 left-4 flex items-center gap-3 rounded-2xl border border-border bg-surface-elevated px-4 py-3 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.6)] sm:left-6"
-          >
-            <CheckCircle
-              weight="fill"
-              className="h-8 w-8 shrink-0 text-accent"
-            />
-            <div>
-              <p className="text-sm font-medium text-foreground">
-                Ticket #4192 resolved
-              </p>
-              <p className="text-xs text-muted">Refund policy question</p>
-            </div>
-          </motion.div>
+          <LiveQueuePreview />
         </motion.div>
       </div>
     </section>
