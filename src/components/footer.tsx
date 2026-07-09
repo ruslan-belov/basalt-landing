@@ -16,7 +16,7 @@ export function Footer() {
         </p>
         <div className="flex items-center gap-6">
           <a
-            href="mailto:hello@basalt.example"
+            href="mailto:r.bilovol94@gmail.com"
             className="text-sm text-muted transition-colors hover:text-foreground"
           >
             Contact
