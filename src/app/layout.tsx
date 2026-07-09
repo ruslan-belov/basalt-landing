@@ -13,9 +13,30 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://basalt-landing-tau.vercel.app"),
   title: "Basalt — The AI agent for business operations",
   description:
     "Basalt reads every ticket, resolves what it can, and hands the rest to your team with full context.",
+  keywords: [
+    "AI agent",
+    "customer support automation",
+    "helpdesk AI",
+    "ticket resolution",
+  ],
+  openGraph: {
+    title: "Basalt — The AI agent for business operations",
+    description:
+      "Basalt reads every ticket, resolves what it can, and hands the rest to your team with full context.",
+    url: "https://basalt-landing-tau.vercel.app",
+    siteName: "Basalt",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Basalt — The AI agent for business operations",
+    description:
+      "Basalt reads every ticket, resolves what it can, and hands the rest to your team with full context.",
+  },
 };
 
 export default function RootLayout({

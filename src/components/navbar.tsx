@@ -3,8 +3,9 @@ import { LogoMark } from "./logo-mark";
 
 const NAV_LINKS = [
   { href: "#product", label: "Product" },
+  { href: "#security", label: "Security" },
   { href: "#how-it-works", label: "How it works" },
-  { href: "#customers", label: "Customers" },
+  { href: "#faq", label: "FAQ" },
 ];
 
 export function Navbar() {
