@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://basalt-landing-tau.vercel.app/sitemap.xml
